@@ -1,0 +1,19 @@
+import React from 'react'
+import "./Video.css"
+import Playvideo from '../../Components/Playvideo/Playvideo'
+import Recomended from '../../Components/Recomened/Recomended'
+import { useParams } from 'react-router-dom'
+
+function Video() {
+
+  const {videoId, categoryId} = useParams();
+
+  return (
+    <div className='play-container'>
+      <Playvideo videoId={videoId}/>
+      <Recomended categoryId={categoryId}/>
+    </div>
+  )
+}
+
+export default Video
